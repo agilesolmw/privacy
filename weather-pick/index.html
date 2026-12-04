@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>날씨픽(Weather Pick) 개인정보처리방침</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <h1>날씨픽(Weather Pick) 개인정보처리방침</h1>
+    <p>시행일 <time datetime="2026-12-04">2026년 12월 4일</time></p>
+    <p>날씨픽 Android 앱(com.gile.app.weatherpick)에 적용됩니다. 날씨픽은 계정 등록 없이 이용할 수 있습니다.</p>
+
+    <h2>위치와 날씨 조회</h2>
+    <p>현재 위치의 날씨를 표시하기 위해 Android에서 사용자가 허용한 정확한 위치 또는 대략적인 위치를 사용합니다. Android 위치 권한은 선택 사항이며, 위치 권한을 허용하지 않아도 지역을 직접 검색하고 해당 지역의 예보를 볼 수 있습니다. 위치 권한은 Android 설정에서 변경할 수 있습니다.</p>
+    <ul>
+      <li>예보를 조회할 때 기상청에는 위치를 변환한 예보 격자 번호와 조회 시각을 전송합니다. Open-Meteo로 예보를 조회할 때는 위도·경도와 예보 조회 조건을 전송합니다.</li>
+      <li>장소 검색이나 현재 위치의 지역 이름 표시에는 Android의 주소 변환 서비스(Geocoder)를 사용합니다. 검색어 또는 위도·경도가 기기에 설정된 주소 변환 서비스에서 처리될 수 있습니다. Open-Meteo에서 지역을 검색할 때는 입력한 지역 이름을 전송합니다.</li>
+      <li>상세 날씨를 열면 선택한 서비스에 지역 이름이나 좌표가 전달될 수 있습니다. 이 서비스에는 네이버, Weather.com, Windy, Ventusky가 포함됩니다. 외부 서비스가 접속 과정에서 처리하는 정보에는 해당 서비스의 개인정보처리방침이 적용됩니다.</li>
+    </ul>
+
+    <h2>사용 통계와 오류 진단</h2>
+    <p>Google Analytics for Firebase를 통해 앱 이용 빈도와 기능 이용 현황을 파악합니다. 앱은 열어 본 날씨 카드 유형, 사용한 예보 API의 제공자와 조회 유형, 위치 권한 허용 여부를 보냅니다. Google Analytics SDK는 앱 설치별 식별자, 앱과 기기 정보, 세션 활동, IP 주소에서 추정한 대략적인 지역 등의 정보를 처리할 수 있습니다.</p>
+    <p>Firebase Crashlytics는 앱 비정상 종료, 응답 없음, 예보 응답 처리 오류를 진단하는 데 사용합니다. Google은 이 기능을 제공하기 위해 오류 기록, 앱과 기기 상태, 설치 식별자, 오류 전후 앱 이용 기록 등을 처리할 수 있습니다.</p>
+
+    <h2>보관과 삭제</h2>
+    <ul>
+      <li>날씨 카드, 최근 선택 지역, 권한 요청 이력, 좌표 기반의 예보 캐시는 기기에 저장합니다. 오래된 예보 캐시는 새 예보를 저장할 때 정리합니다. Android 설정에서 날씨픽의 저장공간을 지우거나 앱을 제거하면 기기에 저장된 데이터를 삭제할 수 있습니다.</li>
+      <li>Open-Meteo는 기술 지원을 위한 API 로그에 위치 좌표가 포함될 수 있으며 90일이 지나면 로그를 삭제한다고 안내합니다. <a href="https://open-meteo.com/en/terms">Open-Meteo 이용약관 및 개인정보 안내</a></li>
+      <li>Firebase Crashlytics는 오류 기록과 관련 식별자를 90일 동안 보관한 뒤 삭제 절차를 시작합니다. Google Analytics의 사용자 및 이벤트 기록은 해당 서비스의 보관 설정에 따릅니다. <a href="https://firebase.google.com/support/privacy">Firebase 보관 안내</a> · <a href="https://support.google.com/analytics/answer/7667196?hl=ko">Google Analytics 보관 안내</a></li>
+    </ul>
+
+    <h2>데이터 보호</h2>
+    <p>날씨 API와 Firebase에 데이터를 전송할 때 HTTPS를 사용합니다. 기기 내 카드 설정과 예보 캐시는 앱 전용 저장공간에 저장합니다.</p>
+    <p>이 방침 페이지는 GitHub Pages에서 제공됩니다. GitHub는 페이지 방문자의 IP 주소를 보안 목적으로 기록합니다. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages 데이터 수집 안내</a></p>
+
+    <h2>개인정보 문의</h2>
+    <p>개발자 김정민</p>
+    <p>개인정보 처리에 관한 문의나 열람·삭제 요청은 <a href="mailto:agilesolmw@gmail.com">agilesolmw@gmail.com</a>으로 보내 주세요.</p>
+  </main>
+</body>
+</html>
